@@ -1,0 +1,90 @@
+import pygame
+
+# --- CONFIGURACIÓN DE PANTALLA ---
+ANCHO = 854  
+ALTO = 480  
+FPS = 60
+TITULO = "Ingeniería Quest: Action RPG"
+
+# --- TAMAÑO DEL MUNDO ---
+TILESIZE = 64
+ANCHO_MAPA = 40 
+ALTO_MAPA = 25 
+
+# --- COLORES ---
+BLANCO = (255, 255, 255)
+NEGRO = (0, 0, 0)
+GRIS_SUELO = (30, 30, 30)
+
+COLOR_JUGADOR = (0, 100, 255) 
+COLOR_ENEMIGO = (255, 50, 50) 
+COLOR_BOSS = (150, 0, 200)    
+COLOR_BALA = (255, 255, 0)    
+COLOR_BALA_BOSS = (100, 255, 100) 
+COLOR_PARED = (100, 100, 100) 
+COLOR_TEXTO = (255, 255, 255)
+COLOR_MONEDA = (255, 215, 0)
+COLOR_ESCUDO = (0, 255, 255)
+COLOR_ESPADA = (200, 200, 200) 
+
+# --- COLORES NUEVOS (TERMINAL Y PISTAS) ---
+COLOR_TERMINAL_BG = (10, 10, 20)      
+COLOR_TERMINAL_TEXT = (0, 255, 0)     
+COLOR_PISTA_BG = (255, 255, 200)      
+COLOR_PISTA_TEXT = (0, 0, 0)          
+
+# --- UI ---
+TAMAÑO_FUENTE = 16 
+ANCHO_BARRA_VIDA = 100 
+ALTO_BARRA_VIDA = 10
+COLOR_VIDA_LLENA = (0, 255, 0) 
+COLOR_VIDA_VACIA = (255, 0, 0) 
+
+# --- BALANCE DEL JUEGO ---
+VELOCIDAD_JUGADOR = 5
+VELOCIDAD_ENEMIGO = 3
+VELOCIDAD_BOSS = 4        
+
+SALUD_MAXIMA = 100
+DAÑO_ENEMIGO = 10         
+DAÑO_BOSS = 30            
+DAÑO_BALA_BOSS = 20       
+
+# --- VIDA DE LOS ENEMIGOS (AUMENTADA) ---
+VIDA_BOSS = 600           # Antes 50. Ahora aguanta 15 espadazos.
+VIDA_ENEMIGO = 100        # Antes 30. Ahora aguanta 3 espadazos.
+
+MONEDAS_POR_COFRE = 100
+
+MUNICION_INICIAL = 20
+MUNICION_CAJA = 10        
+CURACION_CORAZON = 20     
+
+DURACION_ESCUDO = 3000    
+COOLDOWN_ESCUDO = 8000    
+
+# --- ARMAS ---
+VELOCIDAD_FLECHA = 12
+COOLDOWN_ARCO = 400      
+DAÑO_FLECHA = 25          
+
+ALCANCE_ESPADA = 60       
+COOLDOWN_ESPADA = 500     
+DAÑO_ESPADA = 40          
+DURACION_GOLPE = 100      
+
+# --- DEBUG ---
+MODO_DEBUG = True
+
+# --- CONTROLES POR DEFECTO ---
+TECLAS_DEFAULT = {
+    'ARRIBA': pygame.K_w,
+    'ABAJO': pygame.K_s,
+    'IZQUIERDA': pygame.K_a,
+    'DERECHA': pygame.K_d,
+    'ATACAR': pygame.K_SPACE, # O Click Izquierdo (Manejado aparte)
+    'ESCUDO': pygame.K_e,
+    'INTERACTUAR': pygame.K_f,
+    'INVENTARIO': pygame.K_i,
+    'PAUSA': pygame.K_ESCAPE
+}
